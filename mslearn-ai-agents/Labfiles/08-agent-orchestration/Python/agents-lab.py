@@ -154,7 +154,7 @@ async def main() -> None:
 
     etapas: dict[str, str] = {}
     for resp in result.get_outputs():
-        for msg in cast(list[Message], resp.messagens):
+        for msg in cast(list[Message], resp.messages):
             nome_agente= msg.author_name or str(msg.role)
             texto_gerado= msg.text or ""
             etapas[nome_agente]= texto_gerado
